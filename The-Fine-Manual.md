@@ -2,9 +2,7 @@
 ## An SD/MMC card interface for Acorn Atom computers
 
 ### Introduction
-AtoMMC2 provides modern mass storage for the classic British Atom computer. It is a combination hard/software solution designed to fit inside the Atom's case without unusual modifications to the machine. As of version 2.0 it provides full read and write access to files on a FAT formatted MMC or SD/SDHC card. It will work on any Atom computer as it doesn't require RAM, ROM or hardware expansions.
-
-This guide assumes firmware version 2.2+ is installed in both Atom and interface.
+AtoMMC2 provides modern mass storage for the classic British Atom computer. It is a combination hard/software solution designed to fit inside the Atom's case without unusual modifications to the machine. It provides full read and write access to files on a FAT formatted MMC or SD/SDHC card. It will work on any Atom computer as it doesn't require RAM, ROM or hardware expansions.
 
 Read on or jump to:
 * [Initialisation](#Initialisation)
