@@ -8,7 +8,7 @@ Read on or jump to:
 * [Initialisation](#Initialisation)
 * [Adding software to the card](#Adding-software-to-the-card)
 * [Firmware reference](#Firmware-reference)
-* [The User Port](#The-user-port)
+* [The 'user port'](#The-user-port)
 * [Upgrading the interface's firmware](#Upgrading-the-firmware)
 * [Troubleshooting](#Troubleshooting)
 
