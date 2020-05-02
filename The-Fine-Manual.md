@@ -17,7 +17,7 @@ The interface attaches to PL8, a 20 pin dual-row header on the Atom's main board
 
 The interface is usually mounted inside the Atom's case. This may be achieved by any method which will electrically/spatially insulate the interface from the Atom's main board. My recommendation is to put a 90 degree bend in the main cable and situate the interface in the base of the case, looping the cable over the right-hand edge of the PCB, avoiding the mounting hole. Care must be taken that the placement of the interface will not interfere with case fitting. 'Servo tape', carpet tape or self-adhesive Velcro strips are recommended fixatives, though leaving it loose is a valid option. The dongle may be tucked inside the case too if access to the card is not required or desired.
 
-AtomMMC is shipped with the SD card adapter board/dongle attached to the main interface board. It is quite gratifying to snap off the adapter so I leave this for the pleasure of the new owner :D
+AtomMMC may be shipped with the SD card adapter board/dongle attached to the main interface board. It is quite gratifying to snap off the adapter so I leave this for the pleasure of the new owner :D
 
 There are 2 versions of the Atom ROM. One is configured as a service ROM and occupies the memory map in the utility ROM space of #A000->AFFF. Interrupts are used to initialise the system. The second is recommended for users of memory expansion systems with the ability to put code in the DOS ROM memory region at #E000. This version doesn't need interrupt support but requires two small patches to the Atom kernel ROM and naturally precludes the use of Atom DOS without appropriate ROM switching.
 
