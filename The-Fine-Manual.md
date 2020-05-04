@@ -226,3 +226,7 @@ The boot loader is robust but there may be combinations of firmware updates whic
   * This is pretty normal. Remove/bypass regulators and supply a healthy 5V.
 
 Revised 20/05/2011
+
+### Further reading
+
+[The Atom Technical Manual](http://chrisacorns.computinghistory.org.uk/docs/Acorn/Manuals/Acorn_AtomTechnicalManual.pdf) at Chris's Acorns
